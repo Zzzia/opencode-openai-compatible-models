@@ -1,0 +1,25 @@
+{
+  "name": "opencode-openai-compatible-models",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that discovers OpenAI-compatible provider models from /models at startup.",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "plugin",
+    "openai-compatible",
+    "models"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  }
+}
